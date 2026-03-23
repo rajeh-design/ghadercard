@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر الغدير</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+  body {
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #fff;
+    scroll-behavior: smooth;
+  }
+
+  header {
+    text-align: center;
+    padding: 30px 20px;
+    background: rgba(0,0,0,0.35);
+  }
+
+  .logo {
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, #ff4444 0%, #ff8800 100%);
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    animation: bounce 2s infinite;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  header h1 {
+    font-size: 2.5em;
+    margin: 0;
+    color: #ffdd00;
+    text-shadow: 2px 2px #000;
+  }
+
+  header p {
+    font-size: 1.3em;
+    margin: 10px 0 0;
+    color: #fff;
+  }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 25px 0;
+  }
+
+  nav a {
+    background: linear-gradient(45deg, #ff4444, #ff8800);
+    color: #fff;
+    padding: 12px 25px;
+    margin: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  nav a:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ffdd00;
+  }
+
+  .content {
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  .payment-methods {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 25px;
+  }
+
+  .payment {
+    background: linear-gradient(135deg, #ff4444, #ff8800);
+    padding: 18px 30px;
+    margin: 10px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+  }
+
+  .payment:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ffdd00;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.35);
+    margin-top: 30px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"></div>
+  <h1>متجر الغدير</h1>
+  <p>اشحن العابك وتطبيقاتك بكل ثقة وأمان</p>
+</header>
+
+<nav>
+  <a href="#section1">القسم 1</a>
+  <a href="#section2">القسم 2</a>
+  <a href="#section3">القسم 3</a>
+  <a href="#section4">القسم 4</a>
+  <a href="#section5">القسم 5</a>
+  <a href="#section6">القسم 6</a>
+  <a href="#section7">القسم 7</a>
+  <a href="#section8">القسم 8</a>
+</nav>
+
+<div class="content">
+  <h2>طرق الدفع</h2>
+  <div class="payment-methods">
+    <div class="payment">سيريتل كاش</div>
+    <div class="payment">MTN كاش</div>
+    <div class="payment">شام كاش</div>
+  </div>
+  <p style="margin-top:20px; font-size:1.2em;">للتواصل: 0997799364</p>
+</div>
+
+<footer>
+  جميع الحقوق محفوظة © متجر الغدير
+</footer>
+
+<!-- أقسام وهمية للتصفح -->
+<div id="section1"></div>
+<div id="section2"></div>
+<div id="section3"></div>
+<div id="section4"></div>
+<div id="section5"></div>
+<div id="section6"></div>
+<div id="section7"></div>
+<div id="section8"></div>
+
+</body>
+</html>
